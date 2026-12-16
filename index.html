@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit | Calculator</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+<header><strong><i></i> Orbit</strong><button id="historyBtn" aria-label="Calculation history">↺ History</button></header>
+<section aria-label="Display">
+<div class="meta">STANDARD <span>●</span></div>
+<div id="expression"></div>
+<output aria-live="polite">0</output>
+</section>
+<div id="keys"></div>
+<dialog><header>History<button id="closeBtn" aria-label="Close">✕</button></header><div id="list"></div><button id="clear">Clear history</button></dialog>
+</main>
+</body></html>

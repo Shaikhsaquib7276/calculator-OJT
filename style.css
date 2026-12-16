@@ -1,0 +1,34 @@
+@font-face{font-family:brand;src:url(400.ttf)}
+@font-face{font-family:brand;font-weight:bold;src:url(700.ttf)}
+*{box-sizing:border-box}
+body{margin:0;font:16px brand,Arial,sans-serif}
+button,a,input{font:inherit;color:inherit;cursor:pointer;transition:.2s}
+button{border:0;background:none;padding:0}
+button:active{scale:.95}
+a{text-decoration:none}
+svg{vertical-align:middle}
+@keyframes enter{from{opacity:0;transform:translateY(14px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+body{background:radial-gradient(#afa2da 1px,transparent 1px) center/21px 21px,#d7ccff;min-height:100svh;display:grid;place-items:center;padding:24px 0;color:#252237}
+main,dialog{width:min(388px,94vw);background:#f6f4fc;border:2px solid;padding:22px;border-radius:32px;box-shadow:0 7px #aea1d7,0 9px,0 24px 45px #3a246039;animation:enter .5s}
+header,.meta,strong{display:flex;align-items:center;justify-content:space-between}
+header{font-size:24px;font-weight:bold;margin:0 3px 18px}
+strong{letter-spacing:-1.5px;gap:9px}
+i{width:24px;height:24px;background:#7454ed;border-radius:50%;transform:rotate(-32deg)}
+i:after{content:'';display:block;margin:6px -6px;height:8px;border:2px solid #282137;border-radius:50%}
+header button,#clear{font-size:14px;padding:6px 12px;border:1px solid #ccc6de;border-radius:20px}
+section{background:#dfff92;padding:16px 18px;border:2px solid;border-radius:18px;text-align:right;box-shadow:inset 0 4px #0001}
+.meta{font:bold 11px monospace;letter-spacing:2px}
+#expression{height:34px;font-size:21px;margin-top:10px;white-space:nowrap;overflow:auto;scrollbar-width:none}
+output{display:block;line-height:68px;font-size:58px;letter-spacing:-.05em;font-weight:bold}
+#keys{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 10px;margin:22px 0 6px}
+#keys button{height:clamp(46px,7.6svh,64px);background:white;border:1.6px solid;border-radius:17px;font-size:25px;box-shadow:0 3px;transition:.12s}
+#keys .op{background:#c1afff}
+#keys .fn{background:#e2dfef;font-size:21px}
+#keys button:last-child{background:#292542;color:white;border-color:#292542;box-shadow:0 3px #100d21}
+button:hover,#keys button:hover{background:#dfff92;color:#252237}
+#keys button:active{translate:0 3px;box-shadow:none}
+dialog{color:inherit;max-height:70svh}
+dialog::backdrop{background:#20194766;backdrop-filter:blur(4px)}
+#list button{display:block;width:100%;text-align:right;padding:14px;border-top:1px solid #ccc;overflow-wrap:anywhere}
+#clear{margin-top:20px}
